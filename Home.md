@@ -1,4 +1,4 @@
-* **上传到maven私有库**
+* **上传到maven私有库**<BR>
 在本地maven的pom.xml中增加以下内容，其中url是本地私有库的url
 ```
 <mirrors>
